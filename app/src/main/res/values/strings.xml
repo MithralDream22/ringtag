@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">RingTag</string>
+    <string name="picker_label">Choose a sound</string>
+</resources>
